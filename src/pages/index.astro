@@ -1,0 +1,83 @@
+---
+// No imports needed
+---
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>emaiema | Visual · Web · Foto · Redes | Valencia</title>
+    <meta name="description" content="emaiema. Estudio de diseño visual, desarrollo web, fotografía y gestión de redes sociales en Valencia. Muy pronto nueva web.">
+    <meta name="keywords" content="diseño visual, desarrollo web, fotografía, redes sociales, emaiema, estudio creativo Valencia">
+    <link rel="canonical" href="https://emaema.es">
+
+    <meta property="og:title" content="emaiema | Diseño y Comunicación">
+    <meta property="og:description" content="Visual, Web, Foto, Redes. Estamos preparando algo increíble.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=montserrat:300,400,600|playfair-display:400i&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-[#fcfcfc] text-[#1a1a1a] selection:bg-black selection:text-white overflow-hidden">
+    <div class="fixed inset-0 -z-10 bg-[radial-gradient(#d1d1d1_1px,transparent_1px)] [background-size:24px_24px] opacity-20" aria-hidden="true"></div>
+
+    <main class="h-screen flex flex-col justify-between p-8 md:p-20 overflow-hidden">
+      <header class="fade-in flex justify-center md:justify-between items-start w-full">
+        <div class="max-w-2xl hidden md:block">
+          <h2 class="text-xl md:text-3xl font-light leading-tight mb-8 md:mb-10 text-gray-700 tracking-tight">
+            Somos un colectivo que transforma <span class="serif italic text-black">valores</span> en <span class="serif italic text-black">creatividad</span>. Servimos a la sociedad, con equidad y sostenibilidad. Diseño con <span class="serif italic text-black">propósito.</span>
+          </h2>
+        </div>
+
+        <div class="flex flex-col items-center text-center gap-2 text-center">
+          <img src="/logo.png" alt="Logotipo oficial de emaiema" class="h-8 w-auto object-contain">
+          <p class="tracking-[0.3em] uppercase text-xs">
+            Colectivo de diseño
+          </p>                
+        </div>
+      </header>
+
+      <section class="max-w-5xl fade-in flex flex-col justify-center text-center md:text-left" style="animation-delay: 0.2s;">
+        <h1 class="text-7xl md:text-8xl font-light tracking-tight leading-none mb-8 md:mb-12">
+          <span class="serif italic text-gray-300">¡</span>Estamos trabajando en ello<span class="serif italic text-gray-300">!</span>
+        </h1>
+      </section>
+
+      <footer class="fade-in flex flex-col md:flex-row justify-between items-end gap-10" style="animation-delay: 0.4s;">
+        <div class="w-full md:w-auto space-y-4 text-center">
+          <a href="https://www.instagram.com/emaiemadesign" 
+             target="_blank" 
+             rel="noopener noreferrer"
+             class="bg-transparent border border-black text-black px-6 py-3 rounded-lg inline-flex items-center group hover:bg-black hover:text-white hover:scale-105 transition-all duration-500">
+             <i class="fa-brands fa-instagram text-2xl mr-2"></i><span class="text-2xl font-semibold">Instagram</span>
+          </a>
+        </div>
+
+        <div class="w-full md:w-auto text-center md:text-right tracking-wide">
+          <p class="text-lg">Diseño con <i class="fa-solid fa-heart"></i> para el <i class="fa-solid fa-globe"></i></p>
+          <p class="text-lg">&copy; 2026 emaiema.es</p>
+        </div>
+      </footer>
+    </main>
+
+    <style>
+      .serif { font-family: 'Playfair Display', serif; }
+      
+      .fade-in {
+        animation: fadeIn 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      :global(:focus) {
+        outline: 2px solid #000;
+        outline-offset: 4px;
+      }
+    </style>
+</body>
+</html>
